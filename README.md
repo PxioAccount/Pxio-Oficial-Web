@@ -40,7 +40,7 @@ Solo los HTML de la raíz se incluyen en la salida pública. El README, la licen
 
 - General: contact.topxio@pxio.top
 - Soporte: supportpxio@pxio.top
-- Proyectos: newproyect@pxio.top
+- Proyectos: newproject@pxio.top
 
 ## Licencia
 
