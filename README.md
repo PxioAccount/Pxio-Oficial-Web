@@ -8,14 +8,20 @@
 
 ## Acerca de PXIO
 
-PXIO es un espacio dedicado al desarrollo de software, las experiencias digitales y la exploración de inteligencia artificial.
+PXIO es un espacio dedicado al desarrollo de software, las experiencias digitales y la exploración de inteligencia artificial. Menos promesas, más código funcionando.
+
+## Nuestra filosofía
+
+> Tomamos el código en serio. A los bugs, no tanto.
+
+Creamos, probamos y mejoramos. Si algo funciona a la primera, igual lo volvemos a probar.
 
 ## Tecnología
 
 - HTML, CSS y JavaScript nativos.
 - Diseño adaptable y temas claro y oscuro.
 - Identidad visual integrada mediante Data URLs.
-- Sin frameworks ni dependencias externas.
+- Sin frameworks ni dependencias externas. El HTML no necesita una reunión para decidir cómo compilarse.
 
 ## Despliegue
 
